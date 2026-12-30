@@ -50,6 +50,9 @@ footer b{display:block;font-size:2.5rem;font-weight:800;letter-spacing:.12em;col
 [hidden]{display:none!important}
 @media(max-width:600px){.hero .w{grid-template-columns:1fr;justify-items:center;text-align:center}.hero .me,.hero .w>:not(.me){grid-column:1;grid-row:auto}.hero .ur{text-align:center}.btns{justify-content:center}}
 .me{width:300px;height:340px;object-fit:cover;border-radius:28px;box-shadow:14px 14px 0 var(--gold);margin-bottom:14px;max-width:100%}
+.players{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(17rem,100%),1fr));gap:16px;margin-top:12px}
+.players>div{min-width:0}
+.yt{width:100%;aspect-ratio:16/9;border:0;border-radius:14px;background:#000;display:block}
 </style>
 </head>
 <body>
@@ -63,6 +66,7 @@ footer b{display:block;font-size:2.5rem;font-weight:800;letter-spacing:.12em;col
 </div></header>
 <main class="w">
 <section id="about"><div class="pair"><div><h2>About the channel</h2><p>Zohaib makes fun desi videos: challenges, comedy and everyday life. The aim is simple, to make you smile.</p></div><div class="ur" lang="ur"><h2>چینل کے بارے میں</h2><p>زوہیب دیسی تفریحی ویڈیوز بناتے ہیں: چیلنج، مزاح اور روزمرہ زندگی۔ مقصد بس آپ کے چہرے پر مسکراہٹ لانا ہے۔</p></div></div></section>
+<section id="watch"><div class="pair"><div><h2>Watch here</h2><p>Press play to watch.</p></div><div class="ur" lang="ur"><h2>یہیں دیکھیں</h2><p>ویڈیو دیکھنے کے لیے پلے دبائیں۔</p></div></div><div class="players"><div><iframe class="yt" src="https://www.youtube.com/embed/60F-ggiSdQE" title="Zohaib video 1" loading="lazy" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><a href="https://youtu.be/60F-ggiSdQE" target="_blank" rel="noopener">Open on YouTube · یوٹیوب پر دیکھیں</a></div><div><iframe class="yt" src="https://www.youtube.com/embed/nk5_i2qnKaU" title="Zohaib video 2" loading="lazy" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><a href="https://youtu.be/nk5_i2qnKaU" target="_blank" rel="noopener">Open on YouTube · یوٹیوب پر دیکھیں</a></div><div><iframe class="yt" src="https://www.youtube.com/embed/fSkh6Q6K8p0" title="Zohaib video 3" loading="lazy" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><a href="https://youtu.be/fSkh6Q6K8p0" target="_blank" rel="noopener">Open on YouTube · یوٹیوب پر دیکھیں</a></div><div><iframe class="yt" src="https://www.youtube.com/embed/w4C1LdiOK7Q" title="Zohaib video 4" loading="lazy" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><a href="https://youtu.be/w4C1LdiOK7Q" target="_blank" rel="noopener">Open on YouTube · یوٹیوب پر دیکھیں</a></div></div></section>
 <section id="videos"><div class="pair"><div><h2>Videos</h2><p>Pick a type to filter the list.</p></div><div class="ur" lang="ur"><h2>ویڈیوز</h2><p>فہرست دیکھنے کے لیے قسم منتخب کریں۔</p></div></div>
 <div class="filters">
 <button data-f="all" aria-pressed="true">All · سب</button>
